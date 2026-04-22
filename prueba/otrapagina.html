@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Mission - UNIMANA | Un Futuro Brillante Te Espera</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-blue: #1e3a8a;
+            --secondary-blue: #3b82f6;
+            --dark-blue: #172554;
+            --light-blue: #eff6ff;
+        }
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(30, 58, 138, 0.85), rgba(23, 37, 84, 0.9)), 
+                        url('https://images.unsplash.com/photo-1523050853063-915894367ef7?auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navegación -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <div class="bg-blue-900 text-white p-2 rounded-lg font-bold text-xl tracking-tighter">
+                        WORLD MISSION <span class="text-blue-400">UNIMANA</span>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-6 font-medium">
+                        <a href="#inicio" class="text-blue-900 hover:text-blue-600 px-3 py-2 transition">Inicio</a>
+                        <a href="#nosotros" class="text-gray-600 hover:text-blue-600 px-3 py-2 transition">Quiénes Somos</a>
+                        <a href="#programas" class="text-gray-600 hover:text-blue-600 px-3 py-2 transition">Programas</a>
+                        <a href="#contacto" class="bg-blue-700 text-white px-5 py-2 rounded-full hover:bg-blue-800 transition">Matricúlate</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-blue-900 p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero-gradient min-h-[85vh] flex items-center text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center md:text-left grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="bg-blue-500/30 text-blue-200 px-4 py-1 rounded-full text-sm font-semibold uppercase tracking-widest mb-4 inline-block">Matrículas Abiertas</span>
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
+                    Un Futuro <span class="text-blue-400">Brillante</span> Te Espera
+                </h1>
+                <p class="text-xl text-blue-100 mb-8 max-w-lg">
+                    Más de 15 años formando líderes íntegros en modalidades virtuales y presenciales. Transforma tu vida con excelencia académica y valores.
+                </p>
+                <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+                    <a href="#programas" class="bg-white text-blue-900 px-8 py-4 rounded-xl font-bold hover:bg-blue-50 transition flex items-center shadow-lg">
+                        Ver Programas <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                    <div class="bg-blue-600/50 border border-blue-400/30 px-6 py-4 rounded-xl backdrop-blur-sm">
+                        <p class="text-sm">BECAS DISPONIBLES</p>
+                        <p class="text-2xl font-bold">50% - 75%</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hidden md:block">
+                <div class="glass-card p-8 rounded-3xl shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&q=80" alt="Estudiantes Unimana" class="rounded-2xl shadow-inner mb-6">
+                    <div class="flex justify-between items-center text-white">
+                        <div class="text-center px-4">
+                            <p class="text-3xl font-bold">93%</p>
+                            <p class="text-xs uppercase text-blue-300">Aprendizaje Online</p>
+                        </div>
+                        <div class="h-10 w-[1px] bg-blue-400/30"></div>
+                        <div class="text-center px-4">
+                            <p class="text-3xl font-bold">76%</p>
+                            <p class="text-xs uppercase text-blue-300">Graduados</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Quienes Somos -->
+    <section id="nosotros" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-blue-900 text-4xl font-bold mb-4 italic">Nuestra Esencia</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="space-y-8">
+                    <div class="bg-blue-50 p-8 rounded-2xl border-l-8 border-blue-900 shadow-sm">
+                        <h3 class="text-2xl font-bold text-blue-900 mb-4 flex items-center">
+                            <i class="fas fa-history mr-3 text-blue-600"></i> Quiénes Somos
+                        </h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            Somos UNIMANA de la Fundación Cristiana El Maná, afiliada a la Confesión Gobierno Eclesiástico Apostólico y Profético Universal. Regidos por la Ley Estatutaria de la República de Colombia (Ley 133 de 1994 y Ley 115 de 1994), contamos con más de 15 años formando líderes.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="p-6 bg-white border border-gray-100 rounded-xl shadow-sm hover:shadow-md transition">
+                            <i class="fas fa-bullseye text-blue-600 text-2xl mb-3"></i>
+                            <h4 class="font-bold text-blue-900 mb-2">Misión</h4>
+                            <p class="text-sm text-gray-600">Formar líderes con excelencia técnica y científica, visión futurista y valores espirituales.</p>
+                        </div>
+                        <div class="p-6 bg-white border border-gray-100 rounded-xl shadow-sm hover:shadow-md transition">
+                            <i class="fas fa-eye text-blue-600 text-2xl mb-3"></i>
+                            <h4 class="font-bold text-blue-900 mb-2">Visión</h4>
+                            <p class="text-sm text-gray-600">Capacitar integralmente a la población para mejorar la calidad de vida y ampliar horizontes.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80" alt="Campus UNIMANA" class="rounded-3xl shadow-2xl">
+                    <div class="absolute -bottom-6 -left-6 bg-blue-900 text-white p-6 rounded-2xl shadow-xl hidden lg:block">
+                        <p class="text-4xl font-black">+15</p>
+                        <p class="text-sm uppercase tracking-widest">Años de Excelencia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programas de Estudio -->
+    <section id="programas" class="py-24 bg-blue-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Nuestros Programas de Estudio</h2>
+                <p class="text-blue-300">Modalidad 100% Virtual con Calidad Internacional</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Pregrados -->
+                <div class="bg-blue-800/40 p-8 rounded-3xl border border-blue-700 hover:bg-blue-800 transition">
+                    <div class="w-14 h-14 bg-blue-500 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-user-graduate text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-6">Programas Profesionales</h3>
+                    <ul class="space-y-4 text-blue-100">
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-blue-400"></i> Psicología</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-blue-400"></i> Licenciatura en Pedagogía</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-blue-400"></i> Licenciatura en Teología</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-blue-400"></i> Técnica en Enfermería</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-blue-400"></i> Técnica en Veterinaria</li>
+                    </ul>
+                </div>
+
+                <!-- Especializaciones -->
+                <div class="bg-blue-800/40 p-8 rounded-3xl border border-blue-700 hover:bg-blue-800 transition transform md:-translate-y-4">
+                    <div class="w-14 h-14 bg-blue-400 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-brain text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-6">Especializaciones</h3>
+                    <ul class="space-y-4 text-blue-100">
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-blue-300"></i> Neuropsicología Educación</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-blue-300"></i> Psicología Penitenciaria</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-blue-300"></i> Psicología Jurídica</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-blue-300"></i> Sexología y Terapia</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-blue-300"></i> Nutrición Geriátrica</li>
+                    </ul>
+                </div>
+
+                <!-- Maestrías/Otros -->
+                <div class="bg-blue-800/40 p-8 rounded-3xl border border-blue-700 hover:bg-blue-800 transition">
+                    <div class="w-14 h-14 bg-white text-blue-900 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-award text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-6">Maestrías y Diplomados</h3>
+                    <ul class="space-y-4 text-blue-100">
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-blue-200"></i> Maetría en Educación</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-blue-200"></i> Desarrollo Educativo y Social</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-blue-200"></i> PNL (Programación Neuro)</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-blue-200"></i> Inclusión Educativa</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-blue-200"></i> Gerontología</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ubicaciones y Sedes -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl overflow-hidden shadow-xl flex flex-col md:flex-row">
+                <div class="md:w-1/2 p-12 bg-blue-50">
+                    <h2 class="text-3xl font-bold text-blue-900 mb-6">Presencia en el Suroccidente</h2>
+                    <p class="text-gray-600 mb-8">Contamos con sedes administrativas y de apoyo académico para nuestros estudiantes en:</p>
+                    <div class="space-y-6">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Santander de Quilichao</h4>
+                                <p class="text-sm text-gray-500">Cauca, Colombia</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Buenaventura</h4>
+                                <p class="text-sm text-gray-500">Valle del Cauca, Colombia</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 bg-blue-900 p-12 flex flex-col justify-center">
+                    <div class="text-white text-center">
+                        <i class="fas fa-laptop-code text-5xl mb-6 text-blue-400"></i>
+                        <h3 class="text-2xl font-bold mb-4">Alcance Global - Modalidad Virtual</h3>
+                        <p class="text-blue-100">Sin importar dónde estés, UNIMANA te brinda las herramientas para convertirte en profesional desde cualquier lugar del mundo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contacto -->
+    <footer id="contacto" class="bg-dark-blue text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-1 md:col-span-2">
+                    <h3 class="text-3xl font-bold mb-6">WORLD MISSION <span class="text-blue-400">UNIMANA</span></h3>
+                    <p class="text-blue-200 mb-8 max-w-md italic">"Formando líderes y profesionales para los procesos de cambio con visión futurista."</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-blue-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 bg-blue-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 bg-blue-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-blue-400">Contacto</h4>
+                    <ul class="space-y-4 text-blue-100">
+                        <li class="flex items-start">
+                            <i class="fas fa-phone mr-3 mt-1 text-blue-400"></i>
+                            <span>311 6450990</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-envelope mr-3 mt-1 text-blue-400"></i>
+                            <span class="break-all">fundcristianamana@hotmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-blue-400">Admisiones</h4>
+                    <p class="text-sm text-blue-200 mb-4">Inscríbete hoy y solicita tu beca de hasta el 75%.</p>
+                    <button class="bg-blue-600 w-full py-3 rounded-lg font-bold hover:bg-blue-500 transition">Solicitar Info</button>
+                </div>
+            </div>
+            <div class="border-t border-blue-800 pt-8 text-center text-blue-400 text-sm">
+                <p>&copy; 2024 Fundación Cristiana El Maná - UNIMANA. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Flotante WhatsApp -->
+    <a href="https://wa.me/573116450990" target="_blank" class="fixed bottom-8 right-8 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:bg-green-600 transition z-50">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <script>
+        // Animación simple de scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Menú móvil (lógica simplificada)
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        menuBtn.addEventListener('click', () => {
+            alert('Menú de navegación lateral se activaría aquí.');
+        });
+    </script>
+</body>
+</html>
